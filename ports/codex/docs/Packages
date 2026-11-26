@@ -33,7 +33,7 @@ Homepage: https://github.com/NikoVonLas/ios-ports/tree/main/ports/nodejs
 
 Package: com.nikovonlas.github-cli-ios
 Name: GitHub CLI for iPadOS
-Version: 2.105.0-1
+Version: 2.106.0-1
 Architecture: iphoneos-arm64
 Maintainer: NikoVonLas
 Author: GitHub (upstream), NikoVonLas (iPadOS port)
@@ -44,8 +44,8 @@ Conflicts: gh, github-cli
 Provides: gh, github-cli
 Replaces: gh, github-cli
 Tag: purpose::console, role::developer
-Filename: debs/github-cli-ios_2.105.0-1_iphoneos-arm64.deb
-Size: 9661516
-SHA256: f80f921c596cf6e9fc594d1f031a22c71ac847595b77c28200af25ed8b7d8398
+Filename: debs/github-cli-ios_2.106.0-1_iphoneos-arm64.deb
+Size: 9692284
+SHA256: e962db0749550f648c0f519b49f9780020366e3b2cd9abfe0fdd418b389c2d7b
 Description: Native rootless iPadOS port of the official GitHub CLI
 Homepage: https://github.com/NikoVonLas/ios-ports/tree/main/ports/github-cli

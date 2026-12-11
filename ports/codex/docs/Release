@@ -7,5 +7,5 @@ Architectures: iphoneos-arm64
 Components: main
 Description: Developer tool ports for rootless iOS and iPadOS
 SHA256:
- bdcefea7065691f822c737cffd6be4c9c19cd58190d4397d8f7544405f4627f7             1931 Packages
- c226cd7d86ffdcc24a775678290dfebe1dbb3abefdea442965e5c519e4ba796c              791 Packages.gz
+ c03d5d838cbaa3c454d03917462d9d9871c45c57d76011562a7a19808a1b3916             1931 Packages
+ 96cccf8347e26eba3dcd17b165eebde20a33165c620760a13af199d4c531bc2b              790 Packages.gz
